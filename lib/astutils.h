@@ -462,6 +462,12 @@ bool isUnevaluated(const Token *tok);
 
 bool isExhaustiveSwitch(const Token *startbrace);
 
+std::vector<const Token *> getIfChainConditions(const Token *ifTok);
+
+const Token *getIfChainFinalElse(const Token *ifTok);
+
+bool isExhaustiveIfChain(const Token *ifTok);
+
 bool isUnreachableOperand(const Token *tok);
 
 const Token *skipUnreachableBranch(const Token *tok);
